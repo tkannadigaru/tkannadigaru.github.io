@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Sankranti 2027",
+        "imagePath": "eventphotos/sankranthi_2027.jpeg",
+        "description": "Join families from across our community for a joyful Sankranthi celebration with pooja, cultural activities, and a shared lunch. It is a day to come together, celebrate our traditions, and create wonderful memories in Trollhättan.",
+        "date": "Jan 16th, 2027",
+        "location": "Karlstorpsvägen 133, 461 52 Trollhättan",
+        "mapsLink": "https://maps.app.goo.gl/2AjFJUPdKnEZWg9f6",
+        "plansheet": "https://docs.google.com/spreadsheets/d/1PPqfRhrN61-s4osZW1xzuUtyZ28gG_epMgqGNin-Vjk/edit?usp=sharing",
+        "whatsappGroupLink": "https://chat.whatsapp.com/LYja9fPh2wk9nIqLVizlqm",
+        "registrationLink": "https://forms.gle/ivv2z5QS9GDywbKt6",
+        "eventAgenda": [
+            { "time": "10:00 AM", "item": "Start" },
+            { "time": "10:00 AM", "item": "Pooja" },
+            { "time": "11:00 AM", "item": "Cultural Activities" },
+            { "time": "12:30 PM", "item": "Lunch" },
+            { "time": "2:00 PM", "item": "Games & Fun" },
+            { "time": "4:00 PM", "item": "Cultural Performances" },
+            { "time": "5:00 PM", "item": "Cleanup & End" }
+          ]
+    }
+]

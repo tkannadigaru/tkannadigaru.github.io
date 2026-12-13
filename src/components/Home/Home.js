@@ -8,15 +8,15 @@ import { Link } from "react-router-dom";
 import { AiOutlineArrowRight } from "react-icons/ai";
 
 // Set this to true to show the next-event banner again.
-const SHOW_NEXT_EVENT_BANNER = false;
+const SHOW_NEXT_EVENT_BANNER = true;
 
 // Edit the banner message and links here.
 // title and detailsLink are optional. If not provided, the next event's title and registration link will be used instead.
 const NEXT_EVENT_BANNER_INFO = {
-  title: "",
-  message: "was very successful, Thanks to everyone who participated! The planning sheet and whatsapp group are live for 1 more week, make sure you download all photos",
-  detailsLink: "",
-  detailsText: "Event details",
+  title: "Next Event: Sankranti 2027",
+  message: "Registrations now open!!!",
+  detailsLink: "https://forms.gle/ivv2z5QS9GDywbKt6",
+  detailsText: "Register Now!",
 };
 
 function Home() {
